@@ -14,7 +14,7 @@ AudioCloud, a SoundCloud clone, is a music discovery platform that allows users 
 * Users can listen to music
 * Logged in users can upload new music
 
-### 4. Continuous play progress bar (10/06/2019, 1 days)
+### 4. Continuous play progress bar (10/06/2019, 1 day)
 * Users can navigate the site with uninterrupted music playback
 
 ### 5. Dashboard and Profile (10/07/2018, 1 day)
