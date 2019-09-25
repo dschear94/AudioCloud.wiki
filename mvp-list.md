@@ -1,8 +1,4 @@
 # MVP List
-
-***
-
-
 AudioCloud, a SoundCloud clone, is a music discovery platform that allows users to share and enjoy the music they love.
 
 ***
