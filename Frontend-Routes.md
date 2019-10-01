@@ -1,0 +1,28 @@
+Our components are organized as follows:
+
+* Root
+      * App
+          1. NavBar
+          2. (main component goes here)
+          3. MusicBar
+The following routes, defined in App, will render components between NavBar and MusicBar.
+
+* /
+1. Splash
+* /login
+1. SessionForm
+* /signup
+1. SessionForm
+/discover
+1. TrackIndex
+2. TrackIndexItem
+/users/:userId
+ProfileComponent
+ChirpIndex
+ChirpIndexItem
+/chirps/new
+ChirpForm
+/chirps/:chirpId
+ChirpShow
+/chirps/:chirpId/edit
+ChirpForm
