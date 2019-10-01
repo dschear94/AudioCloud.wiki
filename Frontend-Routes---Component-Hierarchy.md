@@ -31,6 +31,9 @@ The following routes, defined in App, will render components between NavBar and 
 
    2. TrackIndexItem
 
+* /upload
+   1. UploadTrackForm
+
 * /:artistId
 
    1. ProfileComponent
