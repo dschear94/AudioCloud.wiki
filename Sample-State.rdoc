@@ -43,15 +43,18 @@
     },
     trackComments: {
         1: {
-            id: 1,
+            trackId: 1,
+            userId: 3,
             body: "epic song!"
         },
         2: {
-            id: 2,
+            trackId: 2,
+            userId: 1,
             body: "what an inspiration."
         },
         3: {
-            id: 3,
+            trackId: 3,
+            userId: 2,
             body: "I sing this every morning in the shower! my dog seems to think it sounds great."
         }
     }
