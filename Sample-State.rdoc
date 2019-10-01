@@ -72,6 +72,23 @@
             body: "I sing this every morning in the shower! my dog seems to think it sounds great."
         }
     }
+    likes: {
+        1: {
+            id: 1,
+            userId: 1,
+            trackId: 2
+        },
+        2: {
+            id: 2,
+            userId: 2,
+            trackId: 3
+        },
+        3: {
+            id: 3,
+            userId: 3,
+            trackId: 2
+        }
+    }
   },
   ui: {
     loading: true/false
