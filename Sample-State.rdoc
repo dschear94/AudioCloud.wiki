@@ -41,24 +41,7 @@
         uploadedTracks: [2],
       }
     },
-    userComments: {
-      10: {
-        commenterId: 11,
-        trackId: 1,
-        commentId: 1
-      },
-      11: {
-        commenterId: 25,
-        trackId: 1,
-        commentId: 2
-      },
-      12: {
-        commenterId: 25,
-        trackId: 3,
-        commentId: 3
-      },
-    },
-    comments: {
+    trackComments: {
         1: {
             id: 1,
             body: "epic song!"
@@ -72,7 +55,7 @@
             body: "I sing this every morning in the shower! my dog seems to think it sounds great."
         }
     }
-    likes: {
+    trackLikes: {
         1: {
             id: 1,
             userId: 1,
