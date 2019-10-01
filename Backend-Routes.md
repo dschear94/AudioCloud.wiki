@@ -15,7 +15,7 @@
 
 ### likes
 * POST /api/likes - creates a like for a track
-* DELETE /api/likes - remove a like from a track
+* DELETE /api/likes/:id - remove a like from a track
 
 ### comments
 * GET /api/tracks/:track_id/comments - returns comments for a track
