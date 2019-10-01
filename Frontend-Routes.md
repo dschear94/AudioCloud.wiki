@@ -47,7 +47,7 @@ The following routes, defined in App, will render components between NavBar and 
 
    3. CommentForm
 
-* /artistId/likes
+* /:artistId/likes
 
    1. TrackIndex
 
