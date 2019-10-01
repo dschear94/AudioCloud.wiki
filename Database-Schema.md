@@ -16,6 +16,7 @@
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
 | artist      | string    | not null                       |
+| album       | string    | not null                       |
 | genres      | string    | not null                       |
 | audio_file  | mp3       | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
