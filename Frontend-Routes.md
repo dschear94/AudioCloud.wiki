@@ -1,10 +1,16 @@
 Our components are organized as follows:
 
 * Root
+
       * App
+
           1. NavBar
+
           2. (main component goes here)
+
           3. MusicBar
+
+
 The following routes, defined in App, will render components between NavBar and MusicBar.
 
 * /
