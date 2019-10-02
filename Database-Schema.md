@@ -4,6 +4,7 @@
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
+| profile_pic     | img       | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
@@ -17,6 +18,7 @@
 | title       | string    | not null                       |
 | album       | string    | not null                       |
 | genres      | string    | not null                       |
+| track_pic   | img       | not null                       |
 | audio_file  | mp3       | not null                       |
 | artist_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
